@@ -4,7 +4,7 @@ from sentence_transformers import SentenceTransformer
 from app_paths import GUIDES_DIR, MODEL_DIR
 
 MIN_SIMILARITY = 0.35
-MAX_RESULTS = 3
+MAX_RESULTS = 2
 
 
 @st.cache_resource
